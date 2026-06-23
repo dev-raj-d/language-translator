@@ -1,0 +1,15 @@
+# Local environment variables (API keys, secrets)
+.env
+.env.*
+
+# External dependencies (don't push these, they are huge!)
+node_modules/
+__pycache__/
+venv/
+.venv/
+myvenv
+.myvenv/
+
+# System specific files
+.DS_Store
+Thumbs.db
